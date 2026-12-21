@@ -19,7 +19,6 @@ class Solution {
 
         if (i < s1.length() && Character.isDigit(s1.charAt(i))) {
             int num = 0;
-
             for (int k = i; k < s1.length()
                     && k < i + 3
                     && Character.isDigit(s1.charAt(k)); k++) {
